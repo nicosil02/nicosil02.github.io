@@ -1,270 +1,138 @@
-<!DOCTYPE HTML>
-<html lang="es" data-lang="es">
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nicolás Silva Andújar</title>
-  <meta name="author" content="Nicolás Silva Andújar">
-  <meta name="description" content="Consultor de asuntos públicos y de gobierno. Regulación de los sectores Pharma, Crop y Tech en la región andina, y datos sobre el debate público en el Perú.">
-  <meta property="og:title" content="Nicolás Silva Andújar">
+  <title>Nicolas Silva Andujar</title>
+  <meta name="description" content="Political scientist and public affairs consultant. Legislative monitoring, regulation and AI governance in the Andean region.">
+  <meta property="og:title" content="Nicolas Silva Andujar">
   <meta property="og:image" content="https://nicosil02.github.io/images/foto.jpg">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23c2410c'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='34' fill='%23fff'%3EN%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="stylesheet.css?v=3">
-  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="stylesheet.css?v=9">
 </head>
 <body>
-<div class="hoja">
+  <p class="idioma"><button type="button" data-set="en">English</button><button type="button" data-set="es">Español</button></p>
 
-  <header class="cabecera">
-    <nav>
-      <a href="#proyectos"><span data-l="es">Proyectos</span><span data-l="en">Projects</span></a>
-      <a href="#video">Video</a>
-      <a href="#publicaciones"><span data-l="es">Publicaciones</span><span data-l="en">Publications</span></a>
-    </nav>
-    <div class="idioma" role="group" aria-label="Idioma / Language">
-      <button type="button" data-set="es" aria-pressed="true">ES</button>
-      <button type="button" data-set="en" aria-pressed="false">EN</button>
+  <header>
+    <img src="images/foto.jpg" alt="Nicolas Silva Andujar" width="150" height="150">
+    <div>
+      <h1>Nicolas Silva Andujar</h1>
+      <p data-l="es">Politólogo y consultor de asuntos públicos en Lima. Seguimiento legislativo y regulatorio en la región andina, y desarrollo de herramientas de IA y datos para el análisis político. Interés de investigación en la gobernanza de la inteligencia artificial.</p>
+      <p data-l="en">Political scientist and public affairs consultant in Lima. Legislative and regulatory monitoring in the Andean region, and development of AI and data tools for political analysis. Research interest in AI governance.</p>
+      <p class="enlaces"><a class="boton" href="files/CV_Nicolas_Silva_Andujar_EN.pdf" download data-l="en">Download CV</a><a class="boton" href="files/CV_Nicolas_Silva.pdf" download data-l="es">Descargar CV</a> <a href="https://github.com/nicosil02">GitHub</a> <a href="https://www.linkedin.com/in/nicolas-silva0522a">LinkedIn</a> <a href="mailto:nicolas.silva@pucp.edu.pe">nicolas.silva@pucp.edu.pe</a></p>
     </div>
   </header>
 
-  <section class="inicio">
-    <img class="foto" src="images/foto.jpg" alt="Foto de Nicolás Silva Andújar">
-    <div>
-      <h1>Nicolás Silva Andújar</h1>
-      <p class="lema">
-        <span data-l="es">Asuntos públicos, regulación y datos</span>
-        <span data-l="en">Public affairs, regulation and data</span>
-      </p>
-      <p data-l="es">
-        Politólogo por la PUCP y consultor de asuntos públicos y de gobierno en Vali Consultores, con foco en la regulación de los sectores Pharma, Crop y Tech en la región andina.
-        Sigo con datos los temas que marcan el debate público en el Perú, desde la seguridad hasta el gasto público.
-      </p>
-      <p data-l="en">
-        Political scientist from PUCP and Public and Government Affairs Consultant at Vali Consultores, focused on regulation of the Pharma, Crop and Tech sectors in the Andean region.
-        I use data to follow the issues that shape public debate in Peru, from security to public spending.
-      </p>
-      <p class="enlaces">
-        <a href="files/CV_Nicolas_Silva.pdf"><span data-l="es">CV en PDF</span><span data-l="en">CV (PDF, Spanish)</span></a>
-        <a href="https://www.linkedin.com/in/nicolas-silva0522a">LinkedIn</a>
-        <a href="https://github.com/nicosil02">GitHub</a>
-        <a href="mailto:nicolas.silva@pucp.edu.pe">nicolas.silva@pucp.edu.pe</a>
-      </p>
-    </div>
-  </section>
-
-
-  <section id="proyectos">
-    <h2><span data-l="es">Proyectos</span><span data-l="en">Projects</span></h2>
-
-    <div class="grilla">
-    <article class="proyecto aparece">
-      <a href="https://nicosil02.github.io/puntos-negros/"><img src="images/puntos-negros.jpg" alt="Mapa de puntos negros de siniestros fatales en el Perú"></a>
-      <div>
-      <p class="etiqueta">Python · ONSV · OpenStreetMap</p>
-      <h3><span data-l="es">Puntos negros en las vías del Perú</span><span data-l="en">Black spots on Peru's roads</span></h3>
-      <p>
-        <span data-l="es"><b>Pregunta.</b> ¿Dónde se repiten los siniestros fatales y qué tienen en común esos lugares?</span>
-        <span data-l="en"><b>Question.</b> Where do fatal crashes keep happening, and what do those places share?</span>
-      </p>
-      <p>
-        <span data-l="es"><b>Resultado.</b> En 286 tramos de 200 metros murió <mark>1 de cada 9</mark> fallecidos entre 2021 y 2025. La mitad fueron atropellos, muchas veces cerca de un paradero.</span>
-        <span data-l="en"><b>Result.</b> <mark>1 in 9</mark> road deaths between 2021 and 2025 happened on 286 stretches of 200 meters. Half were pedestrians being hit, often near a bus stop.</span>
-      </p>
-      <p class="enlaces">
-        <a href="https://nicosil02.github.io/puntos-negros/">Dashboard</a>
-        <a href="https://github.com/nicosil02/puntos-negros"><span data-l="es">Código</span><span data-l="en">Code</span></a>
-        <a href="#video">Reel</a>
-      </p>
-      </div>
-    </article>
-
-    <article class="proyecto aparece">
-      <a href="https://nicosil02.github.io/obras-de-salida/"><img src="images/obras-thumb.jpg" alt="Gasto municipal en obras en cada año de elecciones"></a>
-      <div>
-      <p class="etiqueta">Python · MEF · ONPE · JNE</p>
-      <h3><span data-l="es">Obras de salida</span><span data-l="en">Exit works</span></h3>
-      <p>
-        <span data-l="es"><b>Pregunta.</b> ¿Los alcaldes dejan el gasto en obras para el final de su gestión?</span>
-        <span data-l="en"><b>Question.</b> Do mayors leave spending on public works for the end of their term?</span>
-      </p>
-      <p>
-        <span data-l="es"><b>Resultado.</b> Sí. Desde que no pueden reelegirse, gastan más antes de irse, <mark>30% más</mark> en 2022. Cuando entra el nuevo alcalde, 28% de las obras a medias deja de recibir pagos.</span>
-        <span data-l="en"><b>Result.</b> Yes. Since they can no longer be reelected, they spend more before leaving, <mark>30% more</mark> in 2022. When the new mayor takes office, 28% of unfinished works stop receiving payments.</span>
-      </p>
-      <p class="enlaces">
-        <a href="https://nicosil02.github.io/obras-de-salida/">Dashboard</a>
-        <a href="https://github.com/nicosil02/obras-de-salida"><span data-l="es">Código</span><span data-l="en">Code</span></a>
-      </p>
-      </div>
-    </article>
-
-    <article class="proyecto aparece">
-      <a href="https://github.com/nicosil02/enaho-skills"><img src="images/enaho-thumb.jpg" alt="Mapa de pobreza monetaria por departamento, 2024"></a>
-      <div>
-      <p class="etiqueta">Claude Code · Python · INEI</p>
-      <h3><span data-l="es">Un agente que replica la pobreza oficial</span><span data-l="en">An agent that replicates official poverty</span></h3>
-      <p>
-        <span data-l="es"><b>Pregunta.</b> ¿Puede un agente de IA limpiar la ENAHO y llegar a la misma cifra de pobreza que el INEI?</span>
-        <span data-l="en"><b>Question.</b> Can an AI agent clean Peru's household survey and reach the same poverty rate as the statistics office?</span>
-      </p>
-      <p>
-        <span data-l="es"><b>Resultado.</b> Sí. Con un solo pedido, cuatro skills de Claude Code dan <mark>27.6% de pobreza</mark> en 2024, igual que el INEI, y la misma cifra en los 25 departamentos.</span>
-        <span data-l="en"><b>Result.</b> Yes. With a single request, four Claude Code skills give a <mark>27.6% poverty rate</mark> for 2024, the official figure, and match all 25 departments.</span>
-      </p>
-      <p class="enlaces">
-        <a href="https://github.com/nicosil02/enaho-skills"><span data-l="es">Código</span><span data-l="en">Code</span></a>
-        <a href="images/enaho-mapa.png"><span data-l="es">Mapa</span><span data-l="en">Map</span></a>
-      </p>
-      </div>
-    </article>
-
-    <article class="proyecto aparece">
-      <a href="https://github.com/nicosil02/mcp-bcrp"><img src="images/mcp-thumb.jpg" alt="Pregunta sobre el precio del oro respondida con la serie oficial del BCRP"></a>
-      <div>
-      <p class="etiqueta">Python · FastMCP · BCRP</p>
-      <h3><span data-l="es">Un MCP con las series del BCRP</span><span data-l="en">An MCP server for Peru's central bank data</span></h3>
-      <p>
-        <span data-l="es"><b>Pregunta.</b> ¿Cuántas cifras oficiales del BCRP acierta Claude con un servidor propio y cuántas sin él?</span>
-        <span data-l="en"><b>Question.</b> How many official central bank figures does Claude get right with a custom server, and how many without it?</span>
-      </p>
-      <p>
-        <span data-l="es"><b>Resultado.</b> Con el servidor acierta <mark>10 de 10</mark>, y 30 de 30 al repetirlo tres veces. Sin herramientas no acierta ninguna y con búsqueda web acierta 9.</span>
-        <span data-l="en"><b>Result.</b> With the server it gets <mark>10 out of 10</mark>, and 30 out of 30 over three runs. With no tools it gets none, and with web search it gets 9.</span>
-      </p>
-      <p class="enlaces">
-        <a href="https://github.com/nicosil02/mcp-bcrp"><span data-l="es">Código</span><span data-l="en">Code</span></a>
-        <a href="https://github.com/nicosil02/mcp-bcrp/blob/main/informe.md"><span data-l="es">Informe</span><span data-l="en">Report</span></a>
-      </p>
-      </div>
-    </article>
-
-    <article class="proyecto aparece">
-      <a href="https://github.com/nicosil02/incendios-chacras-peru"><img src="images/incendios-thumb.jpg" alt="Imagen Sentinel-2 de Characato antes y después del incendio; la zona quemada aparece en rojo"></a>
-      <div>
-      <p class="etiqueta">Python · Sentinel-2 · NASA FIRMS</p>
-      <h3><span data-l="es">¿Qué se quemó en Characato?</span><span data-l="en">What burned in Characato?</span></h3>
-      <p>
-        <span data-l="es"><b>Pregunta.</b> Cuando arde un incendio en el Perú, ¿qué se quema, pastizal, matorral o chacras?</span>
-        <span data-l="en"><b>Question.</b> When a wildfire burns in Peru, what burns, grassland, shrubland or farmland?</span>
-      </p>
-      <p>
-        <span data-l="es"><b>Resultado.</b> En Characato (Arequipa, octubre de 2026) ardieron <mark>153 hectáreas</mark>, 71% de matorral y 7 de cultivo. A un kilómetro o menos del fuego quedan 65 hectáreas de chacras.</span>
-        <span data-l="en"><b>Result.</b> In Characato (Arequipa, October 2026) <mark>153 hectares</mark> burned, 71% shrubland and 7 of cropland. Within one kilometer of the fire there are 65 hectares of farmland.</span>
-      </p>
-      <p class="enlaces">
-        <a href="https://github.com/nicosil02/incendios-chacras-peru"><span data-l="es">Código</span><span data-l="en">Code</span></a>
-        <a href="images/incendios.png"><span data-l="es">Mapa</span><span data-l="en">Map</span></a>
-      </p>
-      </div>
-    </article>
-    </div>
-  </section>
-
-  <section id="video" class="aparece">
-    <h2><span data-l="es">Video y demo</span><span data-l="en">Video and demo</span></h2>
-    <p class="nota">
-      <span data-l="es">El reel de Puntos negros. La narración es mi voz clonada con IA.</span>
-      <span data-l="en">The Black spots reel, in Spanish. The narration is my voice, cloned with AI.</span>
-    </p>
-    <iframe class="reel" src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7522435075381022720" title="Reel de Puntos negros en LinkedIn" allowfullscreen></iframe>
-    <p class="nota">
-      <span data-l="es">El dashboard, para recorrerlo aquí o <a href="https://nicosil02.github.io/puntos-negros/">en pantalla completa</a>.</span>
-      <span data-l="en">The dashboard, to explore here or <a href="https://nicosil02.github.io/puntos-negros/">full screen</a>.</span>
-    </p>
-    <iframe class="demo" src="https://nicosil02.github.io/puntos-negros/" title="Dashboard Puntos negros"></iframe>
-  </section>
-
-  <section id="publicaciones" class="aparece">
-    <h2><span data-l="es">Publicaciones</span><span data-l="en">Publications</span></h2>
-    <ul class="lista">
-      <li>
-        <span class="anio">2026</span>
+  <main>
+    <section>
+      <h2><span data-l="es">Proyectos</span><span data-l="en">Projects</span></h2>
+      <article>
+        <div class="visual"><div class="consulta"><p><span data-l="es">Proyectos de ley sobre IA, resultados del 25 de diciembre de 2026</span><span data-l="en">Bills on AI, results from 25 December 2026</span></p><div><b><a href="https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/863"><span data-l="es">Perú 863</span><span data-l="en">Peru 863</span></a></b><i><span data-l="es">En comisión</span><span data-l="en">In committee</span></i><br><span data-l="es">Transparencia y responsabilidad para el uso seguro de la IA</span><span data-l="en">Transparency and responsibility for the safe use of AI</span></div><div><b><a href="https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/447"><span data-l="es">Perú 447</span><span data-l="en">Peru 447</span></a></b><i><span data-l="es">En agenda del Pleno</span><span data-l="en">On floor agenda</span></i><br><span data-l="es">Protección penal de menores frente al uso malicioso de la IA</span><span data-l="en">Criminal law protection for children against malicious AI</span></div><div><b>Ecuador 485405</b><i><span data-l="es">En comisión</span><span data-l="en">In committee</span></i><br><span data-l="es">Desarrollo, uso ético y gobernanza de la IA</span><span data-l="en">Development, ethical use and governance of AI</span></div></div></div>
         <div>
-          <a href="http://hdl.handle.net/20.500.12404/33570">De democracias y desencantos. Una radiografía de los determinantes de las actitudes frágiles hacia la democracia en los países andinos (2020-2023)</a>
-          <span data-l="es">Tesis de licenciatura, PUCP. Presentada en el XIII Congreso Latinoamericano de Ciencia Política (ALACIP), Buenos Aires.</span>
-          <span data-l="en">Undergraduate thesis, PUCP. Presented at the 13th Latin American Political Science Congress (ALACIP), Buenos Aires.</span>
+          <h3><span data-l="es">MCP del Congreso del Perú y la Asamblea del Ecuador</span><span data-l="en">MCP server for Peru's Congress and Ecuador's Assembly</span></h3>
+          <p data-l="es">Permite preguntar a un asistente de IA, como Claude, qué ocurre en ambos parlamentos y obtener respuestas basadas en fuentes oficiales. Ubica proyectos de ley y su estado, lee documentos escaneados y busca en transcripciones y agendas. El portal oficial del Ecuador suele actualizarse tarde, por lo que el servidor lo contrasta con noticias y debates y advierte cuando un proyecto avanzó más de lo que muestra el portal.</p>
+          <p data-l="en">Lets anyone ask an AI assistant such as Claude what is happening in both legislatures and get answers from official sources. It finds bills and their status, reads scanned documents, and searches session transcripts and agendas. Ecuador's official portal is often updated late, so the server checks it against news and debates and warns when a bill has moved further than the portal shows.</p>
+          <p class="enlaces"><a href="https://github.com/nicosil02/mcp-congreso-peru-ecuador"><span data-l="es">Código</span><span data-l="en">Code</span></a></p>
         </div>
-      </li>
-      <li>
-        <span class="anio">2024</span>
+      </article>
+      <article>
+        <div class="visual"><img src="images/p-vali.jpg" alt="Vali Intelligence, bills in Peru's Congress" width="900" height="600"></div>
         <div>
-          <a href="https://doi.org/10.18800/politai.202401.006">La judicialización de los derechos reproductivos en perspectiva comparada. El Anticonceptivo Oral de Emergencia en Perú (2006-2009) y Chile (2007-2008)</a>
-          <span>Con María José Marrou y Hadaly Monzón. <i>Politai</i>, 15(24), 129-154.</span>
+          <h3>Vali Intelligence</h3>
+          <p data-l="es">Sistema de monitoreo legislativo y regulatorio de Vali Consultores para el Perú y Ecuador. Reúne proyectos, agendas, votaciones y cerca de 120 fuentes de noticias, transcribe sesiones y selecciona lo relevante para cada tema.</p>
+          <p data-l="en">Legislative and regulatory monitoring system at Vali Consultores for Peru and Ecuador. It gathers bills, agendas, votes and about 120 news sources, transcribes sessions and selects what is relevant to each topic.</p>
+          <p class="enlaces"><span data-l="es">Uso interno</span><span data-l="en">Internal use</span></p>
         </div>
-      </li>
-      <li>
-        <span class="anio">2024</span>
+      </article>
+      <article>
+        <div class="visual"><a href="https://koyuntura.com"><img src="images/p-koyuntura.jpg" alt="Koyuntura home page" width="900" height="600"></a></div>
         <div>
-          <a href="https://idehpucp.pucp.edu.pe/publicaciones/comentarios-generales-al-proyecto-de-decreto-supremo-que-aprueba-el-reglamento-de-la-ley-no-31814-ley-que-promueve-el-uso-de-la-inteligencia-artificial-en-favor-del-desarrollo-economico-y-social-del/">Comentarios generales al proyecto de reglamento de la Ley 31814, que promueve el uso de la inteligencia artificial</a>
-          <span data-l="es">Con Valeria Reyes, Paola Miranda y Daniela Pulido. IDEHPUCP.</span>
-          <span data-l="en">With Valeria Reyes, Paola Miranda and Daniela Pulido. IDEHPUCP. Comments on the draft regulation of Peru's AI law.</span>
+          <h3>Koyuntura</h3>
+          <p data-l="es">Alertas tempranas de conflictos sociales para operaciones mineras en el Perú. Monitorea la radio regional para detectar demandas, protestas y bloqueos que puedan afectar una mina, un proyecto o sus vías de acceso, y vincula cada alerta con la emisora, el programa y el minuto de la emisión. Startup en desarrollo, como copropietario.</p>
+          <p data-l="en">Early warnings of social conflict for mining operations in Peru. It monitors regional radio to detect demands, protests and roadblocks that may affect a mine, a project or its access roads, and links each alert to the station, program and minute of the broadcast. Startup in development, as co-owner.</p>
+          <p class="enlaces"><a href="https://koyuntura.com"><span data-l="es">Sitio web</span><span data-l="en">Website</span></a></p>
         </div>
-      </li>
-      <li>
-        <span class="anio">2024</span>
+      </article>
+      <article>
+        <div class="visual"><svg viewBox="0 -20 640 427" role="img" aria-label="Protest events per year in Peru, 1980 to 2023"><text data-l="es" x="20" y="30" text-anchor="start" class="tit">Eventos de protesta por año en el Perú</text><text data-l="en" x="20" y="30" text-anchor="start" class="tit">Protest events per year in Peru</text><rect x="20.0" y="161.7" width="11.6" height="156.3"><title>1980: 869</title></rect><rect x="33.6" y="173.4" width="11.6" height="144.6"><title>1981: 804</title></rect><rect x="47.3" y="209.4" width="11.6" height="108.6"><title>1982: 604</title></rect><rect x="60.9" y="88.0" width="11.6" height="230.0"><title>1983: 1279</title></rect><rect x="74.5" y="119.8" width="11.6" height="198.2"><title>1984: 1102</title></rect><rect x="88.2" y="263.2" width="11.6" height="54.8"><title>1985: 305</title></rect><rect x="101.8" y="271.6" width="11.6" height="46.4"><title>1986: 258</title></rect><rect x="115.5" y="194.5" width="11.6" height="123.5"><title>1987: 687</title></rect><rect x="129.1" y="230.1" width="11.6" height="87.9"><title>1988: 489</title></rect><rect x="142.7" y="210.5" width="11.6" height="107.5"><title>1989: 598</title></rect><rect x="156.4" y="224.1" width="11.6" height="93.9"><title>1990: 522</title></rect><rect x="170.0" y="257.2" width="11.6" height="60.8"><title>1991: 338</title></rect><rect x="183.6" y="289.6" width="11.6" height="28.4"><title>1992: 158</title></rect><rect x="197.3" y="286.9" width="11.6" height="31.1"><title>1993: 173</title></rect><rect x="210.9" y="285.5" width="11.6" height="32.5"><title>1994: 181</title></rect><rect x="224.5" y="284.7" width="11.6" height="33.3"><title>1995: 185</title></rect><rect x="238.2" y="285.3" width="11.6" height="32.7"><title>1996: 182</title></rect><rect x="251.8" y="256.9" width="11.6" height="61.1"><title>1997: 340</title></rect><rect x="265.5" y="255.4" width="11.6" height="62.6"><title>1998: 348</title></rect><rect x="279.1" y="276.6" width="11.6" height="41.4"><title>1999: 230</title></rect><rect x="292.7" y="188.5" width="11.6" height="129.5"><title>2000: 720</title></rect><rect x="306.4" y="197.3" width="11.6" height="120.7"><title>2001: 671</title></rect><rect x="320.0" y="174.7" width="11.6" height="143.3"><title>2002: 797</title></rect><rect x="333.6" y="228.4" width="11.6" height="89.6"><title>2003: 498</title></rect><rect x="347.3" y="217.5" width="11.6" height="100.5"><title>2004: 559</title></rect><rect x="360.9" y="189.2" width="11.6" height="128.8"><title>2005: 716</title></rect><rect x="374.5" y="277.2" width="11.6" height="40.8"><title>2006: 227</title></rect><rect x="388.2" y="175.6" width="11.6" height="142.4"><title>2007: 792</title></rect><rect x="401.8" y="159.8" width="11.6" height="158.2"><title>2008: 880</title></rect><rect x="415.5" y="142.7" width="11.6" height="175.3"><title>2009: 975</title></rect><rect x="429.1" y="213.9" width="11.6" height="104.1"><title>2010: 579</title></rect><rect x="442.7" y="189.6" width="11.6" height="128.4"><title>2011: 714</title></rect><rect x="456.4" y="175.6" width="11.6" height="142.4"><title>2012: 792</title></rect><rect x="470.0" y="179.7" width="11.6" height="138.3"><title>2013: 769</title></rect><rect x="483.6" y="204.0" width="11.6" height="114.0"><title>2014: 634</title></rect><rect x="497.3" y="229.5" width="11.6" height="88.5"><title>2015: 492</title></rect><rect x="510.9" y="263.3" width="11.6" height="54.7"><title>2016: 304</title></rect><rect x="524.5" y="257.9" width="11.6" height="60.1"><title>2017: 334</title></rect><rect x="538.2" y="268.4" width="11.6" height="49.6"><title>2018: 276</title></rect><rect x="551.8" y="253.4" width="11.6" height="64.6"><title>2019: 359</title></rect><rect x="565.5" y="285.5" width="11.6" height="32.5" class=mio><title>2020: 181</title></rect><rect x="579.1" y="207.9" width="11.6" height="110.1" class=mio><title>2021: 612</title></rect><rect x="592.7" y="135.5" width="11.6" height="182.5" class=mio><title>2022: 1015</title></rect><rect x="606.4" y="160.3" width="11.6" height="157.7" class=mio><title>2023: 877</title></rect><text data-l="es" x="68" y="80.0" text-anchor="middle" class="num">1 279</text><text data-l="en" x="68" y="80.0" text-anchor="middle" class="num">1,279</text><text data-l="es" x="596" y="127.4745895230649" text-anchor="middle" class="num mio">1 015</text><text data-l="en" x="596" y="127.4745895230649" text-anchor="middle" class="num mio">1,015</text><text x="27" y="340" text-anchor="middle">1980</text><text x="163" y="340" text-anchor="middle">1990</text><text x="300" y="340" text-anchor="middle">2000</text><text x="436" y="340" text-anchor="middle">2010</text><text x="572" y="340" text-anchor="middle">2020</text></svg></div>
         <div>
-          <a href="https://idehpucp.pucp.edu.pe/publicaciones/contribucion-a-la-relatoria-especial-en-derechos-humanos-y-solidaridad-internacional-en-relacion-con-la-convocatoria-de-insumos-para-el-informe-sobre-la-inteligencia-artificial-y-la-solidaridad-intern/">Contribución a la Relatoría Especial de la ONU sobre derechos humanos y solidaridad internacional, para su informe sobre inteligencia artificial</a>
-          <span data-l="es">Con Paola Miranda y Daniela Pulido. IDEHPUCP.</span>
-          <span data-l="en">With Paola Miranda and Daniela Pulido. IDEHPUCP. Input for a UN Special Rapporteur report on AI.</span>
+          <h3><span data-l="es">Base de Eventos de Protesta del Perú</span><span data-l="en">Peru Protest Events Database</span></h3>
+          <p data-l="es">Base de la Escuela de Gobierno de la PUCP, iniciada por Moisés Arce (Tulane University). Colaboración recurrente en las actualizaciones que cubren 2020-2025, con la búsqueda de protestas en diarios y la codificación de actores, demandas y adversarios.</p>
+          <p data-l="en">Database of PUCP's School of Government, started by Moisés Arce (Tulane University). Recurring contribution to the updates covering 2020-2025, identifying protests in newspapers and coding actors, demands and adversaries.</p>
+          <p class="enlaces"><a href="https://democracia-gobernabilidad.pucp.edu.pe/participaci%C3%B3n/protestas-sociales/tablero-de-datos"><span data-l="es">Tablero</span><span data-l="en">Dashboard</span></a> <a href="https://democracia-gobernabilidad.pucp.edu.pe/participaci%C3%B3n/protestas-sociales/bases-de-datos"><span data-l="es">Datos</span><span data-l="en">Data</span></a> <a href="https://doi.org/10.46546/2023-50foro"><span data-l="es">Libro</span><span data-l="en">Book</span></a></p>
         </div>
-      </li>
-    </ul>
-  </section>
+      </article>
+      <article>
+        <div class="visual"><a href="https://puntosnegros-peru.vercel.app"><img src="images/p-puntos-negros.jpg" alt="Map of road crash black spots in Peru" width="900" height="600"></a></div>
+        <div>
+          <h3><span data-l="es">Puntos negros en las vías del Perú</span><span data-l="en">Road crash black spots in Peru</span></h3>
+          <p data-l="es">Mapa de los lugares donde se repiten los siniestros fatales. Una de cada nueve muertes en las vías entre 2021 y 2025 ocurrió en 286 tramos de 200 metros.</p>
+          <p data-l="en">Map of the places where fatal crashes recur. One in nine road deaths between 2021 and 2025 occurred on 286 stretches of 200 meters.</p>
+          <p class="enlaces"><a href="https://puntosnegros-peru.vercel.app"><span data-l="es">Mapa</span><span data-l="en">Map</span></a> <a href="https://github.com/nicosil02/puntos-negros"><span data-l="es">Código</span><span data-l="en">Code</span></a></p>
+        </div>
+      </article>
+      <article>
+        <div class="visual"><a href="https://nicosil02.github.io/obras-de-salida/"><img src="images/p-obras.jpg" alt="Dashboard on municipal public works spending" width="900" height="600"></a></div>
+        <div>
+          <h3><span data-l="es">Obras públicas y ciclo electoral</span><span data-l="en">Public works and the electoral cycle</span></h3>
+          <p data-l="es">Gasto municipal en obras al final de cada mandato, desde que los alcaldes no pueden reelegirse. De junio a diciembre de 2022 fue 30 % mayor que en los mismos meses de 2021.</p>
+          <p data-l="en">Municipal spending on public works at the end of each term, now that mayors cannot be reelected. From June to December 2022 it was 30% higher than in the same months of 2021.</p>
+          <p class="enlaces"><a href="https://nicosil02.github.io/obras-de-salida/"><span data-l="es">Tablero</span><span data-l="en">Dashboard</span></a> <a href="https://github.com/nicosil02/obras-de-salida"><span data-l="es">Código</span><span data-l="en">Code</span></a></p>
+        </div>
+      </article>
+      <article>
+        <div class="visual"><img src="images/p-enaho.jpg" alt="Map of monetary poverty by department in Peru, 2024" width="900" height="600"></div>
+        <div>
+          <h3><span data-l="es">Agente de IA para medir la pobreza</span><span data-l="en">AI agent for poverty measurement</span></h3>
+          <p data-l="es">Limpia y une los módulos de la Encuesta Nacional de Hogares y calcula la pobreza a partir de una sola instrucción. Reproduce la cifra oficial de 2024, 27,6 %, y la de los 25 departamentos.</p>
+          <p data-l="en">Cleans and merges the modules of the National Household Survey and calculates poverty from a single instruction. It reproduces the official 2024 figure, 27.6%, and those of all 25 departments.</p>
+          <p class="enlaces"><a href="https://github.com/nicosil02/enaho-skills"><span data-l="es">Código</span><span data-l="en">Code</span></a></p>
+        </div>
+      </article>
+      <article>
+        <div class="visual"><img src="images/p-bcrp.jpg" alt="Chart of correct answers with and without the server" width="900" height="600"></div>
+        <div>
+          <h3><span data-l="es">MCP del Banco Central de Reserva</span><span data-l="en">MCP server for Peru's Central Bank</span></h3>
+          <p data-l="es">Conecta asistentes de IA con las series económicas oficiales. En una prueba de 10 preguntas, el modelo acertó todas con el servidor, 9 con búsqueda web y ninguna de memoria.</p>
+          <p data-l="en">Connects AI assistants to official economic series. In a test of 10 questions, the model answered all of them correctly with the server, 9 with web search and none from memory.</p>
+          <p class="enlaces"><a href="https://github.com/nicosil02/mcp-bcrp"><span data-l="es">Código</span><span data-l="en">Code</span></a> <a href="https://github.com/nicosil02/mcp-bcrp/blob/main/informe.md"><span data-l="es">Evaluación</span><span data-l="en">Evaluation</span></a></p>
+        </div>
+      </article>
+      <article>
+        <div class="visual"><img src="images/p-incendios.jpg" alt="Satellite images before and after the Characato fire" width="900" height="600"></div>
+        <div>
+          <h3><span data-l="es">Incendio en Characato, Arequipa</span><span data-l="en">Wildfire in Characato, Arequipa</span></h3>
+          <p data-l="es">Compara imágenes satelitales de antes y después del incendio de octubre de 2026. Se quemaron 153 hectáreas, sobre todo matorral, y 65 hectáreas de cultivo quedaron a menos de un kilómetro.</p>
+          <p data-l="en">Compares satellite images from before and after the October 2026 fire. It burned 153 hectares, mostly shrubland, and 65 hectares of cropland were within one kilometer.</p>
+          <p class="enlaces"><a href="https://github.com/nicosil02/incendios-chacras-peru"><span data-l="es">Código</span><span data-l="en">Code</span></a></p>
+        </div>
+      </article>
+    </section>
 
-  <section id="reconocimientos" class="aparece">
-    <h2><span data-l="es">Reconocimientos</span><span data-l="en">Honors</span></h2>
-    <ul class="lista">
-      <li><span class="anio">2026</span><div><span data-l="es">Ponencia presentada en el XIII Congreso de ALACIP, Buenos Aires.</span><span data-l="en">Paper presented at the 13th ALACIP Congress, Buenos Aires.</span></div></li>
-      <li><span class="anio">2025</span><div><span data-l="es">Segundo puesto de 32 en la promoción de Ciencia Política y Gobierno, PUCP, con mención sobresaliente.</span><span data-l="en">Ranked 2nd of 32 in the Political Science and Government class at PUCP, graduated with honors.</span></div></li>
-      <li><span class="anio">2024</span><div><span data-l="es">Becas integrales del QLAB-PUCP para cursos de Python, econometría, prompt engineering y machine learning.</span><span data-l="en">Full scholarships from QLAB-PUCP for courses in Python, econometrics, prompt engineering and machine learning.</span></div></li>
-    </ul>
-  </section>
+    <section>
+      <h2><span data-l="es">Publicaciones</span><span data-l="en">Publications</span> <small data-l="en">in Spanish unless noted</small></h2>
+      <ul>
+        <li><a href="https://github.com/nicosil02/andes-democratic-support">More Disconnected than Discontented: Latent Types of Democratic Support in the Andes, 2020–2024</a><br><span data-l="es">Artículo en inglés, basado en la tesis de licenciatura. Enviado a una revista académica arbitrada, en evaluación. El enlace lleva al código de replicación.</span><span data-l="en">Article in English, based on the undergraduate thesis. Submitted to a peer-reviewed journal, under evaluation. The link leads to the replication code.</span></li>
+      <li><a href="http://hdl.handle.net/20.500.12404/33570"><span data-l="es">De democracias y desencantos. Actitudes frágiles hacia la democracia en los países andinos (2020-2023)</span><span data-l="en">Of Democracies and Disenchantment. Fragile Attitudes toward Democracy in the Andean Countries (2020-2023)</span></a><br><span data-l="es">Tesis de licenciatura, PUCP, 2026. Presentada en el congreso de ALACIP, Buenos Aires.</span><span data-l="en">Undergraduate thesis, PUCP, 2026. Presented at the ALACIP congress, Buenos Aires.</span></li>
+      <li><a href="https://doi.org/10.18800/politai.202401.006"><span data-l="es">La judicialización de los derechos reproductivos en perspectiva comparada. Perú y Chile</span><span data-l="en">The Judicialization of Reproductive Rights in Comparative Perspective. Peru and Chile</span></a><br><span data-l="es">Con María José Marrou y Hadaly Monzón. <i>Politai</i>, 2024.</span><span data-l="en">With María José Marrou and Hadaly Monzón. <i>Politai</i>, 2024.</span></li>
+      <li><a href="https://idehpucp.pucp.edu.pe/publicaciones/comentarios-generales-al-proyecto-de-decreto-supremo-que-aprueba-el-reglamento-de-la-ley-no-31814-ley-que-promueve-el-uso-de-la-inteligencia-artificial-en-favor-del-desarrollo-economico-y-social-del/"><span data-l="es">Comentarios al reglamento de la ley peruana de inteligencia artificial</span><span data-l="en">Comments on the draft regulation of Peru's AI law</span></a><br><span data-l="es">Con Valeria Reyes, Paola Miranda y Daniela Pulido. IDEHPUCP, 2024.</span><span data-l="en">With Valeria Reyes, Paola Miranda and Daniela Pulido. IDEHPUCP, 2024.</span></li>
+      <li><a href="https://idehpucp.pucp.edu.pe/publicaciones/contribucion-a-la-relatoria-especial-en-derechos-humanos-y-solidaridad-internacional-en-relacion-con-la-convocatoria-de-insumos-para-el-informe-sobre-la-inteligencia-artificial-y-la-solidaridad-intern/"><span data-l="es">Aporte a un informe de la ONU sobre inteligencia artificial y solidaridad internacional</span><span data-l="en">Input for a UN report on artificial intelligence and international solidarity</span></a><br><span data-l="es">Con Paola Miranda y Daniela Pulido. IDEHPUCP, 2024.</span><span data-l="en">With Paola Miranda and Daniela Pulido. IDEHPUCP, 2024.</span></li>
+      </ul>
+    </section>
+  </main>
 
-
-  <footer class="pie">
-    <span>© 2026 Nicolás Silva Andújar</span>
-    <span><span data-l="es">Hecho a partir de la plantilla de</span><span data-l="en">Built from the template by</span> <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a></span>
-  </footer>
-
-</div>
-
-<script>
-  (function () {
-    var html = document.documentElement;
+  <script>
     function poner(l) {
-      html.setAttribute('data-lang', l);
-      html.setAttribute('lang', l);
-      document.querySelectorAll('.idioma button').forEach(function (b) {
-        b.setAttribute('aria-pressed', b.dataset.set === l ? 'true' : 'false');
-      });
-      try { localStorage.setItem('idioma', l); } catch (e) {}
+      document.documentElement.lang = document.documentElement.dataset.lang = l;
+      document.querySelectorAll('[data-set]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.set === l); });
     }
-    var guardado = null;
-    try { guardado = localStorage.getItem('idioma'); } catch (e) {}
-    poner(guardado || ((navigator.language || 'es').slice(0, 2) === 'es' ? 'es' : 'en'));
-    document.querySelectorAll('.idioma button').forEach(function (b) {
-      b.addEventListener('click', function () { poner(b.dataset.set); });
+    var elegido = null;
+    try { elegido = localStorage.getItem('idioma-elegido'); } catch (e) {}
+    poner(elegido === 'es' ? 'es' : 'en');
+    document.querySelectorAll('[data-set]').forEach(function (b) {
+      b.onclick = function () { poner(b.dataset.set); try { localStorage.setItem('idioma-elegido', b.dataset.set); } catch (e) {} };
     });
-  })();
-  (function () {
-    var cosas = [].slice.call(document.querySelectorAll('.aparece'));
-    function revisar() {
-      var limite = window.innerHeight * 0.95;
-      cosas = cosas.filter(function (e) {
-        if (e.getBoundingClientRect().top < limite) { e.classList.add('visible'); return false; }
-        return true;
-      });
-      if (!cosas.length) { window.removeEventListener('scroll', alScroll); }
-    }
-    var pendiente = false;
-    function alScroll() { if (!pendiente) { pendiente = true; requestAnimationFrame(function () { pendiente = false; revisar(); }); } }
-    window.addEventListener('scroll', alScroll, { passive: true });
-    window.addEventListener('resize', alScroll);
-    revisar();
-  })();
-</script>
+  </script>
 </body>
 </html>
